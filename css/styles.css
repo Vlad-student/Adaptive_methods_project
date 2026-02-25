@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+}
+
+:root {
+    --main-color: white;
+}
+
+/*HEADER*/
+.header {
+    position: relative;
+    top: 0;
+    z-index: 100;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    background: url('https://live.verstaem.online/webovio/img/hero-bg.jpg') center/cover no-repeat;
+}
+
+.header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+}
+
+.nav__list {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav__list a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 700;
+    font-size: 30px;
+    transition: color 0.2s;
+    padding-right: 30px;
+    color: white;
+}
+
+.nav__list a:hover {
+    color: #6c63ff;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+/*HERO SECTION*/
+.hero {
+    padding: 120px 20px;
+}
+
+.hero__inner {
+    max-width: 600px;
+}
+
+.hero__label {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--main-color);
+    margin-bottom: 12px;
+}
+
+.hero__title {
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 24px;
+    color: var(--main-color);
+}
+
+.hero__text {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 40px;
+    color: var(--main-color);
+    width: 500px;
+}
+
+.btn {
+    color: yellow;
+    font-weight: 700;
+}
+
+/*CARDS*/
+.cards-section {
+    padding: 80px 20px;
+    background: #f9f9f9;
+}
+
+.cards__grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 48px;
+}
+
+.card {
+    flex: 1 1 calc(25% - 18px);
+    padding: 40px 32px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+.card__title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.card__text {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.card__link {
+    color: #6c63ff;
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: auto;
+}
